@@ -1,0 +1,1380 @@
+[
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "unesa.ac.id",
+    "module_name": "subdomain_scan",
+    "date": "2026-05-03 16:40:08.472027",
+    "port": "",
+    "event": "headers: User-Agent: Nettacker 0.4.1 QUIN method: get ssl: false timeout: 3.0 url: https://app.netlas.io/api/domains/?q=*.unesa.ac.id conditions: content: - psikologi.unesa.ac.id - bch.unesa.ac.id - hostinglaravel.unesa.ac.id - ucc.unesa.ac.id - nms.unesa.ac.id - mappingdc.unesa.ac.id - staticsiakadu.unesa.ac.id - e-office.unesa.ac.id - survey.unesa.ac.id - cbt.unesa.ac.id - brahma.unesa.ac.id - cbtsocius.unesa.ac.id - simbkd.unesa.ac.id - simawa.unesa.ac.id - freeipa.unesa.ac.id - forum.unesa.ac.id - lpse.unesa.ac.id - plp.unesa.ac.id - digilib.unesa.ac.id - sipenmaru.unesa.ac.id status_code: - '200'",
+    "json_event": {
+      "timeout": 3.0,
+      "headers": {
+        "User-Agent": "Nettacker 0.4.1 QUIN"
+      },
+      "ssl": false,
+      "url": "https://app.netlas.io/api/domains/?q=*.unesa.ac.id",
+      "method": "get",
+      "response": {
+        "conditions_results": {
+          "status_code": [
+            "200"
+          ],
+          "content": [
+            "psikologi.unesa.ac.id",
+            "bch.unesa.ac.id",
+            "hostinglaravel.unesa.ac.id",
+            "ucc.unesa.ac.id",
+            "nms.unesa.ac.id",
+            "mappingdc.unesa.ac.id",
+            "staticsiakadu.unesa.ac.id",
+            "e-office.unesa.ac.id",
+            "survey.unesa.ac.id",
+            "cbt.unesa.ac.id",
+            "brahma.unesa.ac.id",
+            "cbtsocius.unesa.ac.id",
+            "simbkd.unesa.ac.id",
+            "simawa.unesa.ac.id",
+            "freeipa.unesa.ac.id",
+            "forum.unesa.ac.id",
+            "lpse.unesa.ac.id",
+            "plp.unesa.ac.id",
+            "digilib.unesa.ac.id",
+            "sipenmaru.unesa.ac.id"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "unesa.ac.id",
+    "module_name": "subdomain_scan",
+    "date": "2026-05-03 16:40:08.919224",
+    "port": "",
+    "event": "headers: User-Agent: Nettacker 0.4.1 QUIN method: get ssl: false timeout: 3.0 url: https://api.hackertarget.com/hostsearch/?q=unesa.ac.id conditions: content: - '172.67.75.79 adindacantikavirawanti.blog.unesa.ac.id' - '172.67.75.79 antasena.unesa.ac.id' - '103.242.124.130 asrama.unesa.ac.id' - '172.67.75.79 agisa.unesa.ac.id' - '104.26.14.215 alfinamarshakristiantysidupa.blog.unesa.ac.id' - '103.242.124.140 arisa.unesa.ac.id' - '103.242.124.94 api-tokokece.unesa.ac.id' - '172.67.75.79 akhmadyanuaribadialiyakhfi.blog.unesa.ac.id' - '104.26.14.215 achmadhasyimashari.blog.unesa.ac.id' - '172.67.75.79 alifasalmasafira.blog.unesa.ac.id' - '104.26.14.215 ahmadbangkitmoneta.blog.unesa.ac.id' - '104.26.15.215 alfinurdiantyoktavia.blog.unesa.ac.id' - '104.26.14.215 atletik.unesa.ac.id' - '172.67.75.79 adhamafifdarmawan.blog.unesa.ac.id' - '104.26.14.215 emotcuit.ai.unesa.ac.id' - '104.26.14.215 adityaprapanca.blog.unesa.ac.id' - '172.67.75.79 aipt.unesa.ac.id' - '104.26.14.215 alphapanel.unesa.ac.id' - '104.26.14.215 achmadiyudhapratama.blog.unesa.ac.id' - '104.26.14.215 achmadfajarrachman.blog.unesa.ac.id' - admisi.unesa.ac.id - '172.67.75.79 achmadbagusfirdaus.blog.unesa.ac.id' - '104.26.15.215 bipa.unesa.ac.id' - '104.26.14.215 api.unesa.ac.id' - '172.67.75.79 adeliadwiyanti.blog.unesa.ac.id' - '104.26.15.215 aug2024.unesa.ac.id' - '104.26.14.215 www.bakpk.unesa.ac.id' - '104.26.15.215 alia.unesa.ac.id' - '104.26.14.215 ai-labs.unesa.ac.id' - '104.26.15.215 agusprastyawan.blog.unesa.ac.id' - '104.26.14.215 bebaslab.unesa.ac.id' - '103.242.124.114 emocuit.ai.unesa.ac.id' - '104.26.15.215 violencedetection.ai.unesa.ac.id' - '103.234.210.55 beasiswa.unesa.ac.id' - '104.26.14.215 aug-2024.unesa.ac.id' - '103.242.124.241 api-sistemcerdas.unesa.ac.id' - '104.26.15.215 abdulsaidiramir.blog.unesa.ac.id' - '104.26.15.215 artric.unesa.ac.id' - '172.67.75.79 agusprihanto1.blog.unesa.ac.id' - '172.67.75.79 abdulkholiqmaarif.blog.unesa.ac.id' - '104.26.14.215 blog.unesa.ac.id' - '172.67.75.79 abigaeltesalonikanatania.blog.unesa.ac.id' - '103.242.124.252 apps-lib.unesa.ac.id' - '104.26.15.215 ahmadvaurelpambudi.blog.unesa.ac.id' - '172.67.75.79 bch.unesa.ac.id' - '104.26.15.215 bapomi.unesa.ac.id' - '103.242.124.79 alumni.unesa.ac.id' - '172.67.75.79 bakpk.unesa.ac.id' - '104.26.14.215 as-58822-124-130.unesa.ac.id' - '172.67.75.79 andi.unesa.ac.id' status_code: - '200'",
+    "json_event": {
+      "timeout": 3.0,
+      "headers": {
+        "User-Agent": "Nettacker 0.4.1 QUIN"
+      },
+      "ssl": false,
+      "url": "https://api.hackertarget.com/hostsearch/?q=unesa.ac.id",
+      "method": "get",
+      "response": {
+        "conditions_results": {
+          "status_code": [
+            "200"
+          ],
+          "content": [
+            "172.67.75.79\nadindacantikavirawanti.blog.unesa.ac.id",
+            "172.67.75.79\nantasena.unesa.ac.id",
+            "103.242.124.130\nasrama.unesa.ac.id",
+            "172.67.75.79\nagisa.unesa.ac.id",
+            "104.26.14.215\nalfinamarshakristiantysidupa.blog.unesa.ac.id",
+            "103.242.124.140\narisa.unesa.ac.id",
+            "103.242.124.94\napi-tokokece.unesa.ac.id",
+            "172.67.75.79\nakhmadyanuaribadialiyakhfi.blog.unesa.ac.id",
+            "104.26.14.215\nachmadhasyimashari.blog.unesa.ac.id",
+            "172.67.75.79\nalifasalmasafira.blog.unesa.ac.id",
+            "104.26.14.215\nahmadbangkitmoneta.blog.unesa.ac.id",
+            "104.26.15.215\nalfinurdiantyoktavia.blog.unesa.ac.id",
+            "104.26.14.215\natletik.unesa.ac.id",
+            "172.67.75.79\nadhamafifdarmawan.blog.unesa.ac.id",
+            "104.26.14.215\nemotcuit.ai.unesa.ac.id",
+            "104.26.14.215\nadityaprapanca.blog.unesa.ac.id",
+            "172.67.75.79\naipt.unesa.ac.id",
+            "104.26.14.215\nalphapanel.unesa.ac.id",
+            "104.26.14.215\nachmadiyudhapratama.blog.unesa.ac.id",
+            "104.26.14.215\nachmadfajarrachman.blog.unesa.ac.id",
+            "admisi.unesa.ac.id",
+            "172.67.75.79\nachmadbagusfirdaus.blog.unesa.ac.id",
+            "104.26.15.215\nbipa.unesa.ac.id",
+            "104.26.14.215\napi.unesa.ac.id",
+            "172.67.75.79\nadeliadwiyanti.blog.unesa.ac.id",
+            "104.26.15.215\naug2024.unesa.ac.id",
+            "104.26.14.215\nwww.bakpk.unesa.ac.id",
+            "104.26.15.215\nalia.unesa.ac.id",
+            "104.26.14.215\nai-labs.unesa.ac.id",
+            "104.26.15.215\nagusprastyawan.blog.unesa.ac.id",
+            "104.26.14.215\nbebaslab.unesa.ac.id",
+            "103.242.124.114\nemocuit.ai.unesa.ac.id",
+            "104.26.15.215\nviolencedetection.ai.unesa.ac.id",
+            "103.234.210.55\nbeasiswa.unesa.ac.id",
+            "104.26.14.215\naug-2024.unesa.ac.id",
+            "103.242.124.241\napi-sistemcerdas.unesa.ac.id",
+            "104.26.15.215\nabdulsaidiramir.blog.unesa.ac.id",
+            "104.26.15.215\nartric.unesa.ac.id",
+            "172.67.75.79\nagusprihanto1.blog.unesa.ac.id",
+            "172.67.75.79\nabdulkholiqmaarif.blog.unesa.ac.id",
+            "104.26.14.215\nblog.unesa.ac.id",
+            "172.67.75.79\nabigaeltesalonikanatania.blog.unesa.ac.id",
+            "103.242.124.252\napps-lib.unesa.ac.id",
+            "104.26.15.215\nahmadvaurelpambudi.blog.unesa.ac.id",
+            "172.67.75.79\nbch.unesa.ac.id",
+            "104.26.15.215\nbapomi.unesa.ac.id",
+            "103.242.124.79\nalumni.unesa.ac.id",
+            "172.67.75.79\nbakpk.unesa.ac.id",
+            "104.26.14.215\nas-58822-124-130.unesa.ac.id",
+            "172.67.75.79\nandi.unesa.ac.id"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:40:12.564445",
+    "port": 80,
+    "event": "host: unesa.ac.id method: tcp_connect_send_and_receive port: 80 timeout: 3.0 conditions: http: - HTTP/1.1 400 - 'Content-Type: ' - 'Server: ' - 'Content-Length: 155' log: '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''http'', ''ssl_flag'': False}' service: - '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''http'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "unesa.ac.id",
+      "port": 80,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'http', 'ssl_flag': False}"
+          ],
+          "http": [
+            "HTTP/1.1 400",
+            "Content-Type: ",
+            "Server: ",
+            "Content-Length: 155"
+          ],
+          "log": "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'http', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:40:12.562055",
+    "port": 443,
+    "event": "host: unesa.ac.id method: tcp_connect_send_and_receive port: 443 timeout: 3.0 conditions: http: - HTTP/1.1 400 - 'Content-Type: ' - 'Server: ' - 'Content-Length: 155' log: '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''https'', ''ssl_flag'': False}' service: - '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''https'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "unesa.ac.id",
+      "port": 443,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'https', 'ssl_flag': False}"
+          ],
+          "http": [
+            "HTTP/1.1 400",
+            "Content-Type: ",
+            "Server: ",
+            "Content-Length: 155"
+          ],
+          "log": "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'https', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "admisi.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:40:19.474489",
+    "port": 80,
+    "event": "host: admisi.unesa.ac.id method: tcp_connect_send_and_receive port: 80 timeout: 3.0 conditions: http: - HTTP/1.1 400 - 'Content-Type: ' - 'Server: ' - 'Content-Length: 155' log: '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''http'', ''ssl_flag'': False}' service: - '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''http'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "admisi.unesa.ac.id",
+      "port": 80,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'http', 'ssl_flag': False}"
+          ],
+          "http": [
+            "HTTP/1.1 400",
+            "Content-Type: ",
+            "Server: ",
+            "Content-Length: 155"
+          ],
+          "log": "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'http', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "admisi.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:40:19.623160",
+    "port": 443,
+    "event": "host: admisi.unesa.ac.id method: tcp_connect_send_and_receive port: 443 timeout: 3.0 conditions: http: - HTTP/1.1 400 - 'Content-Type: ' - 'Server: ' - 'Content-Length: 155' log: '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''https'', ''ssl_flag'': False}' service: - '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''https'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "admisi.unesa.ac.id",
+      "port": 443,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'https', 'ssl_flag': False}"
+          ],
+          "http": [
+            "HTTP/1.1 400",
+            "Content-Type: ",
+            "Server: ",
+            "Content-Length: 155"
+          ],
+          "log": "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'https', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:40:33.650308",
+    "port": 8080,
+    "event": "host: unesa.ac.id method: tcp_connect_send_and_receive port: 8080 timeout: 3.0 conditions: http: - HTTP/1.1 400 - 'Content-Type: ' - 'Server: ' - 'Content-Length: 155' log: '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''http-alt'', ''ssl_flag'': False}' service: - '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''http-alt'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "unesa.ac.id",
+      "port": 8080,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'http-alt', 'ssl_flag': False}"
+          ],
+          "http": [
+            "HTTP/1.1 400",
+            "Content-Type: ",
+            "Server: ",
+            "Content-Length: 155"
+          ],
+          "log": "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'http-alt', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:40:33.690066",
+    "port": 8443,
+    "event": "host: unesa.ac.id method: tcp_connect_send_and_receive port: 8443 timeout: 3.0 conditions: http: - HTTP/1.1 400 - 'Content-Type: ' - 'Server: ' - 'Content-Length: 155' log: '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''unknown'', ''ssl_flag'': False}' service: - '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''unknown'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "unesa.ac.id",
+      "port": 8443,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'unknown', 'ssl_flag': False}"
+          ],
+          "http": [
+            "HTTP/1.1 400",
+            "Content-Type: ",
+            "Server: ",
+            "Content-Length: 155"
+          ],
+          "log": "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'unknown', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "admisi.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:40:40.733677",
+    "port": 8080,
+    "event": "host: admisi.unesa.ac.id method: tcp_connect_send_and_receive port: 8080 timeout: 3.0 conditions: http: - HTTP/1.1 400 - 'Content-Type: ' - 'Server: ' - 'Content-Length: 155' log: '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''http-alt'', ''ssl_flag'': False}' service: - '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''http-alt'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "admisi.unesa.ac.id",
+      "port": 8080,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'http-alt', 'ssl_flag': False}"
+          ],
+          "http": [
+            "HTTP/1.1 400",
+            "Content-Type: ",
+            "Server: ",
+            "Content-Length: 155"
+          ],
+          "log": "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'http-alt', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "admisi.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:40:40.735651",
+    "port": 8443,
+    "event": "host: admisi.unesa.ac.id method: tcp_connect_send_and_receive port: 8443 timeout: 3.0 conditions: http: - HTTP/1.1 400 - 'Content-Type: ' - 'Server: ' - 'Content-Length: 155' log: '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''unknown'', ''ssl_flag'': False}' service: - '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''unknown'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "admisi.unesa.ac.id",
+      "port": 8443,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'unknown', 'ssl_flag': False}"
+          ],
+          "http": [
+            "HTTP/1.1 400",
+            "Content-Type: ",
+            "Server: ",
+            "Content-Length: 155"
+          ],
+          "log": "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'unknown', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "psikologi.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:40:45.851348",
+    "port": 80,
+    "event": "host: psikologi.unesa.ac.id method: tcp_connect_send_and_receive port: 80 timeout: 3.0 conditions: http: - HTTP/1.1 400 - 'Content-Type: ' - 'Server: ' - 'Content-Length: 155' log: '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''http'', ''ssl_flag'': False}' service: - '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''http'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "psikologi.unesa.ac.id",
+      "port": 80,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'http', 'ssl_flag': False}"
+          ],
+          "http": [
+            "HTTP/1.1 400",
+            "Content-Type: ",
+            "Server: ",
+            "Content-Length: 155"
+          ],
+          "log": "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'http', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "psikologi.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:40:45.886926",
+    "port": 443,
+    "event": "host: psikologi.unesa.ac.id method: tcp_connect_send_and_receive port: 443 timeout: 3.0 conditions: http: - HTTP/1.1 400 - 'Content-Type: ' - 'Server: ' - 'Content-Length: 155' log: '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''https'', ''ssl_flag'': False}' service: - '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''https'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "psikologi.unesa.ac.id",
+      "port": 443,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'https', 'ssl_flag': False}"
+          ],
+          "http": [
+            "HTTP/1.1 400",
+            "Content-Type: ",
+            "Server: ",
+            "Content-Length: 155"
+          ],
+          "log": "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'https', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "psikologi.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:41:06.997106",
+    "port": 8080,
+    "event": "host: psikologi.unesa.ac.id method: tcp_connect_send_and_receive port: 8080 timeout: 3.0 conditions: http: - HTTP/1.1 400 - 'Content-Type: ' - 'Server: ' - 'Content-Length: 155' log: '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''http-alt'', ''ssl_flag'': False}' service: - '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''http-alt'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "psikologi.unesa.ac.id",
+      "port": 8080,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'http-alt', 'ssl_flag': False}"
+          ],
+          "http": [
+            "HTTP/1.1 400",
+            "Content-Type: ",
+            "Server: ",
+            "Content-Length: 155"
+          ],
+          "log": "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'http-alt', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "psikologi.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:41:07.290464",
+    "port": 8443,
+    "event": "host: psikologi.unesa.ac.id method: tcp_connect_send_and_receive port: 8443 timeout: 3.0 conditions: http: - HTTP/1.1 400 - 'Content-Type: ' - 'Server: ' - 'Content-Length: 155' log: '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''unknown'', ''ssl_flag'': False}' service: - '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''unknown'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "psikologi.unesa.ac.id",
+      "port": 8443,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'unknown', 'ssl_flag': False}"
+          ],
+          "http": [
+            "HTTP/1.1 400",
+            "Content-Type: ",
+            "Server: ",
+            "Content-Length: 155"
+          ],
+          "log": "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'unknown', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "ucc.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:41:59.514440",
+    "port": 80,
+    "event": "host: ucc.unesa.ac.id method: tcp_connect_send_and_receive port: 80 timeout: 3.0 conditions: http: - HTTP/1.1 400 - 'Content-Type: ' - 'Server: ' - 'Content-Length: 769' log: '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 769''], ''default_service'': ''http'', ''ssl_flag'': False}' service: - '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 769''], ''default_service'': ''http'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "ucc.unesa.ac.id",
+      "port": 80,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 769'], 'default_service': 'http', 'ssl_flag': False}"
+          ],
+          "http": [
+            "HTTP/1.1 400",
+            "Content-Type: ",
+            "Server: ",
+            "Content-Length: 769"
+          ],
+          "log": "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 769'], 'default_service': 'http', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "ucc.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:41:59.531092",
+    "port": 443,
+    "event": "host: ucc.unesa.ac.id method: tcp_connect_send_and_receive port: 443 timeout: 3.0 conditions: log: '{''running_service'': ''open_port'', ''matched_regex'': [''443''], ''default_service'': ''https'', ''ssl_flag'': False}' service: - '{''running_service'': ''open_port'', ''matched_regex'': [''443''], ''default_service'': ''https'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "ucc.unesa.ac.id",
+      "port": 443,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'open_port', 'matched_regex': ['443'], 'default_service': 'https', 'ssl_flag': False}"
+          ],
+          "log": "{'running_service': 'open_port', 'matched_regex': ['443'], 'default_service': 'https', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "ucc.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:41:59.771674",
+    "port": 21,
+    "event": "host: ucc.unesa.ac.id method: tcp_connect_send_and_receive port: 21 timeout: 3.0 conditions: ftp: - !!python/tuple - '' - '' ftps: - !!python/tuple - '' - '' log: '{''running_service'': ''smtps'', ''matched_regex'': [''Server ready''], ''default_service'': ''ftp'', ''ssl_flag'': False}' service: - '{''running_service'': ''smtps'', ''matched_regex'': [''Server ready''], ''default_service'': ''ftp'', ''ssl_flag'': False}' smtp: - Server ready smtps: - Server ready",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "ucc.unesa.ac.id",
+      "port": 21,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'smtps', 'matched_regex': ['Server ready'], 'default_service': 'ftp', 'ssl_flag': False}"
+          ],
+          "ftp": [
+            [
+              "",
+              ""
+            ]
+          ],
+          "ftps": [
+            [
+              "",
+              ""
+            ]
+          ],
+          "smtp": [
+            "Server ready"
+          ],
+          "smtps": [
+            "Server ready"
+          ],
+          "log": "{'running_service': 'smtps', 'matched_regex': ['Server ready'], 'default_service': 'ftp', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "ucc.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:42:12.305537",
+    "port": 3306,
+    "event": "host: ucc.unesa.ac.id method: tcp_connect_send_and_receive port: 3306 timeout: 3.0 conditions: log: '{''running_service'': ''mariadb'', ''matched_regex'': [''mysql_native_password'', ''1.8.6-MariaDB''], ''default_service'': ''mysql'', ''ssl_flag'': False}' mariadb: - mysql_native_password - 1.8.6-MariaDB service: - '{''running_service'': ''mariadb'', ''matched_regex'': [''mysql_native_password'', ''1.8.6-MariaDB''], ''default_service'': ''mysql'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "ucc.unesa.ac.id",
+      "port": 3306,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'mariadb', 'matched_regex': ['mysql_native_password', '1.8.6-MariaDB'], 'default_service': 'mysql', 'ssl_flag': False}"
+          ],
+          "mariadb": [
+            "mysql_native_password",
+            "1.8.6-MariaDB"
+          ],
+          "log": "{'running_service': 'mariadb', 'matched_regex': ['mysql_native_password', '1.8.6-MariaDB'], 'default_service': 'mysql', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "staticsiakadu.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:43:09.604775",
+    "port": 443,
+    "event": "host: staticsiakadu.unesa.ac.id method: tcp_connect_send_and_receive port: 443 timeout: 3.0 conditions: log: '{''running_service'': ''open_port'', ''matched_regex'': [''443''], ''default_service'': ''https'', ''ssl_flag'': False}' service: - '{''running_service'': ''open_port'', ''matched_regex'': [''443''], ''default_service'': ''https'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "staticsiakadu.unesa.ac.id",
+      "port": 443,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'open_port', 'matched_regex': ['443'], 'default_service': 'https', 'ssl_flag': False}"
+          ],
+          "log": "{'running_service': 'open_port', 'matched_regex': ['443'], 'default_service': 'https', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "staticsiakadu.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:43:12.559640",
+    "port": 80,
+    "event": "host: staticsiakadu.unesa.ac.id method: tcp_connect_send_and_receive port: 80 timeout: 3.0 conditions: log: '{''running_service'': ''open_port'', ''matched_regex'': [''80''], ''default_service'': ''http'', ''ssl_flag'': False}' service: - '{''running_service'': ''open_port'', ''matched_regex'': [''80''], ''default_service'': ''http'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "staticsiakadu.unesa.ac.id",
+      "port": 80,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'open_port', 'matched_regex': ['80'], 'default_service': 'http', 'ssl_flag': False}"
+          ],
+          "log": "{'running_service': 'open_port', 'matched_regex': ['80'], 'default_service': 'http', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "e-office.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:43:43.026071",
+    "port": 80,
+    "event": "host: e-office.unesa.ac.id method: tcp_connect_send_and_receive port: 80 timeout: 3.0 conditions: http: - HTTP/1.1 400 - 'Content-Type: ' - 'Server: ' - 'Content-Length: 155' log: '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''http'', ''ssl_flag'': False}' service: - '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''http'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "e-office.unesa.ac.id",
+      "port": 80,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'http', 'ssl_flag': False}"
+          ],
+          "http": [
+            "HTTP/1.1 400",
+            "Content-Type: ",
+            "Server: ",
+            "Content-Length: 155"
+          ],
+          "log": "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'http', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "e-office.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:43:43.065070",
+    "port": 443,
+    "event": "host: e-office.unesa.ac.id method: tcp_connect_send_and_receive port: 443 timeout: 3.0 conditions: http: - HTTP/1.1 400 - 'Content-Type: ' - 'Server: ' - 'Content-Length: 155' log: '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''https'', ''ssl_flag'': False}' service: - '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''https'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "e-office.unesa.ac.id",
+      "port": 443,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'https', 'ssl_flag': False}"
+          ],
+          "http": [
+            "HTTP/1.1 400",
+            "Content-Type: ",
+            "Server: ",
+            "Content-Length: 155"
+          ],
+          "log": "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'https', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "e-office.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:44:04.336540",
+    "port": 8080,
+    "event": "host: e-office.unesa.ac.id method: tcp_connect_send_and_receive port: 8080 timeout: 3.0 conditions: http: - HTTP/1.1 400 - 'Content-Type: ' - 'Server: ' - 'Content-Length: 155' log: '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''http-alt'', ''ssl_flag'': False}' service: - '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''http-alt'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "e-office.unesa.ac.id",
+      "port": 8080,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'http-alt', 'ssl_flag': False}"
+          ],
+          "http": [
+            "HTTP/1.1 400",
+            "Content-Type: ",
+            "Server: ",
+            "Content-Length: 155"
+          ],
+          "log": "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'http-alt', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "e-office.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:44:04.464448",
+    "port": 8443,
+    "event": "host: e-office.unesa.ac.id method: tcp_connect_send_and_receive port: 8443 timeout: 3.0 conditions: http: - HTTP/1.1 400 - 'Content-Type: ' - 'Server: ' - 'Content-Length: 155' log: '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''unknown'', ''ssl_flag'': False}' service: - '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''unknown'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "e-office.unesa.ac.id",
+      "port": 8443,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'unknown', 'ssl_flag': False}"
+          ],
+          "http": [
+            "HTTP/1.1 400",
+            "Content-Type: ",
+            "Server: ",
+            "Content-Length: 155"
+          ],
+          "log": "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'unknown', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "survey.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:44:16.512222",
+    "port": 80,
+    "event": "host: survey.unesa.ac.id method: tcp_connect_send_and_receive port: 80 timeout: 3.0 conditions: http: - HTTP/1.1 400 - 'Content-Type: ' - 'Server: ' - 'Content-Length: 155' log: '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''http'', ''ssl_flag'': False}' service: - '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''http'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "survey.unesa.ac.id",
+      "port": 80,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'http', 'ssl_flag': False}"
+          ],
+          "http": [
+            "HTTP/1.1 400",
+            "Content-Type: ",
+            "Server: ",
+            "Content-Length: 155"
+          ],
+          "log": "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'http', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "survey.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:44:16.548137",
+    "port": 443,
+    "event": "host: survey.unesa.ac.id method: tcp_connect_send_and_receive port: 443 timeout: 3.0 conditions: http: - HTTP/1.1 400 - 'Content-Type: ' - 'Server: ' - 'Content-Length: 155' log: '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''https'', ''ssl_flag'': False}' service: - '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''https'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "survey.unesa.ac.id",
+      "port": 443,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'https', 'ssl_flag': False}"
+          ],
+          "http": [
+            "HTTP/1.1 400",
+            "Content-Type: ",
+            "Server: ",
+            "Content-Length: 155"
+          ],
+          "log": "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'https', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "survey.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:44:37.882761",
+    "port": 8080,
+    "event": "host: survey.unesa.ac.id method: tcp_connect_send_and_receive port: 8080 timeout: 3.0 conditions: http: - HTTP/1.1 400 - 'Content-Type: ' - 'Server: ' - 'Content-Length: 155' log: '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''http-alt'', ''ssl_flag'': False}' service: - '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''http-alt'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "survey.unesa.ac.id",
+      "port": 8080,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'http-alt', 'ssl_flag': False}"
+          ],
+          "http": [
+            "HTTP/1.1 400",
+            "Content-Type: ",
+            "Server: ",
+            "Content-Length: 155"
+          ],
+          "log": "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'http-alt', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "survey.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:44:37.914231",
+    "port": 8443,
+    "event": "host: survey.unesa.ac.id method: tcp_connect_send_and_receive port: 8443 timeout: 3.0 conditions: http: - HTTP/1.1 400 - 'Content-Type: ' - 'Server: ' - 'Content-Length: 155' log: '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''unknown'', ''ssl_flag'': False}' service: - '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''unknown'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "survey.unesa.ac.id",
+      "port": 8443,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'unknown', 'ssl_flag': False}"
+          ],
+          "http": [
+            "HTTP/1.1 400",
+            "Content-Type: ",
+            "Server: ",
+            "Content-Length: 155"
+          ],
+          "log": "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'unknown', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "simbkd.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:45:32.091043",
+    "port": 80,
+    "event": "host: simbkd.unesa.ac.id method: tcp_connect_send_and_receive port: 80 timeout: 3.0 conditions: http: - HTTP/1.1 400 - 'Content-Type: ' - 'Server: ' - 'Content-Length: 155' log: '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''http'', ''ssl_flag'': False}' service: - '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''http'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "simbkd.unesa.ac.id",
+      "port": 80,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'http', 'ssl_flag': False}"
+          ],
+          "http": [
+            "HTTP/1.1 400",
+            "Content-Type: ",
+            "Server: ",
+            "Content-Length: 155"
+          ],
+          "log": "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'http', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "simbkd.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:45:32.118606",
+    "port": 443,
+    "event": "host: simbkd.unesa.ac.id method: tcp_connect_send_and_receive port: 443 timeout: 3.0 conditions: http: - HTTP/1.1 400 - 'Content-Type: ' - 'Server: ' - 'Content-Length: 155' log: '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''https'', ''ssl_flag'': False}' service: - '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''https'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "simbkd.unesa.ac.id",
+      "port": 443,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'https', 'ssl_flag': False}"
+          ],
+          "http": [
+            "HTTP/1.1 400",
+            "Content-Type: ",
+            "Server: ",
+            "Content-Length: 155"
+          ],
+          "log": "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'https', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "simbkd.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:45:53.351143",
+    "port": 8080,
+    "event": "host: simbkd.unesa.ac.id method: tcp_connect_send_and_receive port: 8080 timeout: 3.0 conditions: http: - HTTP/1.1 400 - 'Content-Type: ' - 'Server: ' - 'Content-Length: 155' log: '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''http-alt'', ''ssl_flag'': False}' service: - '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''http-alt'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "simbkd.unesa.ac.id",
+      "port": 8080,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'http-alt', 'ssl_flag': False}"
+          ],
+          "http": [
+            "HTTP/1.1 400",
+            "Content-Type: ",
+            "Server: ",
+            "Content-Length: 155"
+          ],
+          "log": "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'http-alt', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "simbkd.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:45:53.450466",
+    "port": 8443,
+    "event": "host: simbkd.unesa.ac.id method: tcp_connect_send_and_receive port: 8443 timeout: 3.0 conditions: http: - HTTP/1.1 400 - 'Content-Type: ' - 'Server: ' - 'Content-Length: 155' log: '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''unknown'', ''ssl_flag'': False}' service: - '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''unknown'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "simbkd.unesa.ac.id",
+      "port": 8443,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'unknown', 'ssl_flag': False}"
+          ],
+          "http": [
+            "HTTP/1.1 400",
+            "Content-Type: ",
+            "Server: ",
+            "Content-Length: 155"
+          ],
+          "log": "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'unknown', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "simawa.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:46:05.847268",
+    "port": 80,
+    "event": "host: simawa.unesa.ac.id method: tcp_connect_send_and_receive port: 80 timeout: 3.0 conditions: http: - HTTP/1.1 400 - 'Content-Type: ' - 'Server: ' - 'Content-Length: 155' log: '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''http'', ''ssl_flag'': False}' service: - '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''http'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "simawa.unesa.ac.id",
+      "port": 80,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'http', 'ssl_flag': False}"
+          ],
+          "http": [
+            "HTTP/1.1 400",
+            "Content-Type: ",
+            "Server: ",
+            "Content-Length: 155"
+          ],
+          "log": "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'http', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "simawa.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:46:06.003651",
+    "port": 443,
+    "event": "host: simawa.unesa.ac.id method: tcp_connect_send_and_receive port: 443 timeout: 3.0 conditions: http: - HTTP/1.1 400 - 'Content-Type: ' - 'Server: ' - 'Content-Length: 155' log: '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''https'', ''ssl_flag'': False}' service: - '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''https'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "simawa.unesa.ac.id",
+      "port": 443,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'https', 'ssl_flag': False}"
+          ],
+          "http": [
+            "HTTP/1.1 400",
+            "Content-Type: ",
+            "Server: ",
+            "Content-Length: 155"
+          ],
+          "log": "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'https', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "simawa.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:46:26.964717",
+    "port": 8080,
+    "event": "host: simawa.unesa.ac.id method: tcp_connect_send_and_receive port: 8080 timeout: 3.0 conditions: http: - HTTP/1.1 400 - 'Content-Type: ' - 'Server: ' - 'Content-Length: 155' log: '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''http-alt'', ''ssl_flag'': False}' service: - '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''http-alt'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "simawa.unesa.ac.id",
+      "port": 8080,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'http-alt', 'ssl_flag': False}"
+          ],
+          "http": [
+            "HTTP/1.1 400",
+            "Content-Type: ",
+            "Server: ",
+            "Content-Length: 155"
+          ],
+          "log": "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'http-alt', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "simawa.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:46:27.026538",
+    "port": 8443,
+    "event": "host: simawa.unesa.ac.id method: tcp_connect_send_and_receive port: 8443 timeout: 3.0 conditions: http: - HTTP/1.1 400 - 'Content-Type: ' - 'Server: ' - 'Content-Length: 155' log: '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''unknown'', ''ssl_flag'': False}' service: - '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''unknown'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "simawa.unesa.ac.id",
+      "port": 8443,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'unknown', 'ssl_flag': False}"
+          ],
+          "http": [
+            "HTTP/1.1 400",
+            "Content-Type: ",
+            "Server: ",
+            "Content-Length: 155"
+          ],
+          "log": "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'unknown', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "plp.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:46:58.809448",
+    "port": 80,
+    "event": "host: plp.unesa.ac.id method: tcp_connect_send_and_receive port: 80 timeout: 3.0 conditions: http: - HTTP/1.1 400 - 'Content-Type: ' - 'Server: ' - 'Content-Length: 155' log: '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''http'', ''ssl_flag'': False}' service: - '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''http'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "plp.unesa.ac.id",
+      "port": 80,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'http', 'ssl_flag': False}"
+          ],
+          "http": [
+            "HTTP/1.1 400",
+            "Content-Type: ",
+            "Server: ",
+            "Content-Length: 155"
+          ],
+          "log": "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'http', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "plp.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:46:58.849967",
+    "port": 443,
+    "event": "host: plp.unesa.ac.id method: tcp_connect_send_and_receive port: 443 timeout: 3.0 conditions: http: - HTTP/1.1 400 - 'Content-Type: ' - 'Server: ' - 'Content-Length: 155' log: '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''https'', ''ssl_flag'': False}' service: - '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''https'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "plp.unesa.ac.id",
+      "port": 443,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'https', 'ssl_flag': False}"
+          ],
+          "http": [
+            "HTTP/1.1 400",
+            "Content-Type: ",
+            "Server: ",
+            "Content-Length: 155"
+          ],
+          "log": "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'https', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "plp.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:47:20.037680",
+    "port": 8080,
+    "event": "host: plp.unesa.ac.id method: tcp_connect_send_and_receive port: 8080 timeout: 3.0 conditions: http: - HTTP/1.1 400 - 'Content-Type: ' - 'Server: ' - 'Content-Length: 155' log: '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''http-alt'', ''ssl_flag'': False}' service: - '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''http-alt'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "plp.unesa.ac.id",
+      "port": 8080,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'http-alt', 'ssl_flag': False}"
+          ],
+          "http": [
+            "HTTP/1.1 400",
+            "Content-Type: ",
+            "Server: ",
+            "Content-Length: 155"
+          ],
+          "log": "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'http-alt', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "plp.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:47:20.212891",
+    "port": 8443,
+    "event": "host: plp.unesa.ac.id method: tcp_connect_send_and_receive port: 8443 timeout: 3.0 conditions: http: - HTTP/1.1 400 - 'Content-Type: ' - 'Server: ' - 'Content-Length: 155' log: '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''unknown'', ''ssl_flag'': False}' service: - '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''unknown'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "plp.unesa.ac.id",
+      "port": 8443,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'unknown', 'ssl_flag': False}"
+          ],
+          "http": [
+            "HTTP/1.1 400",
+            "Content-Type: ",
+            "Server: ",
+            "Content-Length: 155"
+          ],
+          "log": "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'unknown', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "digilib.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:47:32.266701",
+    "port": 80,
+    "event": "host: digilib.unesa.ac.id method: tcp_connect_send_and_receive port: 80 timeout: 3.0 conditions: http: - HTTP/1.1 400 - 'Content-Type: ' - 'Server: ' - 'Content-Length: 155' log: '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''http'', ''ssl_flag'': False}' service: - '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''http'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "digilib.unesa.ac.id",
+      "port": 80,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'http', 'ssl_flag': False}"
+          ],
+          "http": [
+            "HTTP/1.1 400",
+            "Content-Type: ",
+            "Server: ",
+            "Content-Length: 155"
+          ],
+          "log": "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'http', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "digilib.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:47:32.268289",
+    "port": 443,
+    "event": "host: digilib.unesa.ac.id method: tcp_connect_send_and_receive port: 443 timeout: 3.0 conditions: http: - HTTP/1.1 400 - 'Content-Type: ' - 'Server: ' - 'Content-Length: 155' log: '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''https'', ''ssl_flag'': False}' service: - '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''https'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "digilib.unesa.ac.id",
+      "port": 443,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'https', 'ssl_flag': False}"
+          ],
+          "http": [
+            "HTTP/1.1 400",
+            "Content-Type: ",
+            "Server: ",
+            "Content-Length: 155"
+          ],
+          "log": "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'https', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "digilib.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:47:53.357631",
+    "port": 8080,
+    "event": "host: digilib.unesa.ac.id method: tcp_connect_send_and_receive port: 8080 timeout: 3.0 conditions: http: - HTTP/1.1 400 - 'Content-Type: ' - 'Server: ' - 'Content-Length: 155' log: '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''http-alt'', ''ssl_flag'': False}' service: - '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''http-alt'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "digilib.unesa.ac.id",
+      "port": 8080,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'http-alt', 'ssl_flag': False}"
+          ],
+          "http": [
+            "HTTP/1.1 400",
+            "Content-Type: ",
+            "Server: ",
+            "Content-Length: 155"
+          ],
+          "log": "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'http-alt', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "digilib.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:47:53.381149",
+    "port": 8443,
+    "event": "host: digilib.unesa.ac.id method: tcp_connect_send_and_receive port: 8443 timeout: 3.0 conditions: http: - HTTP/1.1 400 - 'Content-Type: ' - 'Server: ' - 'Content-Length: 155' log: '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''unknown'', ''ssl_flag'': False}' service: - '{''running_service'': ''http'', ''matched_regex'': [''HTTP/1.1 400'', ''Content-Type: '', ''Server: '', ''Content-Length: 155''], ''default_service'': ''unknown'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "digilib.unesa.ac.id",
+      "port": 8443,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'unknown', 'ssl_flag': False}"
+          ],
+          "http": [
+            "HTTP/1.1 400",
+            "Content-Type: ",
+            "Server: ",
+            "Content-Length: 155"
+          ],
+          "log": "{'running_service': 'http', 'matched_regex': ['HTTP/1.1 400', 'Content-Type: ', 'Server: ', 'Content-Length: 155'], 'default_service': 'unknown', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "sipenmaru.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:48:08.496461",
+    "port": 80,
+    "event": "host: sipenmaru.unesa.ac.id method: tcp_connect_send_and_receive port: 80 timeout: 3.0 conditions: log: '{''running_service'': ''open_port'', ''matched_regex'': [''80''], ''default_service'': ''http'', ''ssl_flag'': False}' service: - '{''running_service'': ''open_port'', ''matched_regex'': [''80''], ''default_service'': ''http'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "sipenmaru.unesa.ac.id",
+      "port": 80,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'open_port', 'matched_regex': ['80'], 'default_service': 'http', 'ssl_flag': False}"
+          ],
+          "log": "{'running_service': 'open_port', 'matched_regex': ['80'], 'default_service': 'http', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  },
+  {
+    "scan_id": "olwolqbtpfrkmrbmnqexrtmjdszkjjwl",
+    "target": "sipenmaru.unesa.ac.id",
+    "module_name": "port_scan",
+    "date": "2026-05-03 16:48:08.558251",
+    "port": 443,
+    "event": "host: sipenmaru.unesa.ac.id method: tcp_connect_send_and_receive port: 443 timeout: 3.0 conditions: log: '{''running_service'': ''open_port'', ''matched_regex'': [''443''], ''default_service'': ''https'', ''ssl_flag'': False}' service: - '{''running_service'': ''open_port'', ''matched_regex'': [''443''], ''default_service'': ''https'', ''ssl_flag'': False}'",
+    "json_event": {
+      "timeout": 3.0,
+      "host": "sipenmaru.unesa.ac.id",
+      "port": 443,
+      "method": "tcp_connect_send_and_receive",
+      "response": {
+        "conditions_results": {
+          "service": [
+            "{'running_service': 'open_port', 'matched_regex': ['443'], 'default_service': 'https', 'ssl_flag': False}"
+          ],
+          "log": "{'running_service': 'open_port', 'matched_regex': ['443'], 'default_service': 'https', 'ssl_flag': False}"
+        },
+        "ssl_flag": false
+      }
+    }
+  }
+]

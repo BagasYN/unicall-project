@@ -1,0 +1,51 @@
+/* Quick phrase base style */
+.deaf-side-stack{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+.deaf-side-stack .meet-chat-panel{
+  min-height:0;
+  flex:1;
+}
+.quick-phrase-panel{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:18px;
+  box-shadow:0 12px 28px rgba(16,24,40,.08);
+  padding:14px;
+}
+.quick-phrase-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+  margin-bottom:12px;
+}
+.quick-phrase-header strong{
+  color:var(--navy);
+}
+.quick-phrase-header span{
+  color:var(--muted);
+  font-size:12px;
+}
+.quick-phrase-grid{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:8px;
+}
+.quick-phrase-grid button{
+  border:1px solid var(--line);
+  background:#f8fafc;
+  color:#1f2937;
+  border-radius:12px;
+  padding:10px 12px;
+  text-align:left;
+  font-weight:800;
+  line-height:1.35;
+}
+.quick-phrase-grid button:hover{
+  background:#eef5ff;
+  border-color:#cfe0ff;
+  color:#0b5cff;
+}

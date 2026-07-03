@@ -1,0 +1,16 @@
+import fs from "fs";
+import path from "path";
+import { fileURLToPath } from "url";
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+const root = path.resolve(__dirname, "..");
+const videosDir = path.join(root, "public", "videos");
+const out = path.join(root, "src", "data", "sibiWords.js");
+const exts = new Set([".mp4",".webm",".ogg",".mov"]);
+if (!fs.existsSync(videosDir)) fs.mkdirSync(videosDir, { recursive:true });
+const clean = (name) => path.basename(name, path.extname(name)).replace(/[_-]+/g," ").replace(/\s+/g," ").trim().toLowerCase();
+const title = (word) => word.split(" ").map(w => w ? w[0].toUpperCase()+w.slice(1) : w).join(" ");
+const files = fs.readdirSync(videosDir).filter(f => exts.has(path.extname(f).toLowerCase())).sort((a,b)=>a.localeCompare(b,"id"));
+const data = files.map((file,i)=>({ id:i+1, word:clean(file), displayWord:title(clean(file)), category:"Semua", videoUrl:`/videos/${file}`, fileName:file, source:"Folder public/videos" }));
+fs.writeFileSync(out, `// Dibuat otomatis oleh scripts/syncVideos.js\n// Tambahkan video ke public/videos lalu jalankan npm run sync-videos\n\nexport const sibiWords = ${JSON.stringify(data,null,2)};\n\nexport const categories = ["Semua"];\n`, "utf8");
+console.log(`Sinkronisasi selesai: ${data.length} video ditemukan.`);

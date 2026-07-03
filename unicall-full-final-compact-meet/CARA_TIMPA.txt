@@ -1,0 +1,23 @@
+PATCH COMPACT MEET UI
+
+File yang ditimpa/ditambah:
+1. src/pages/DeafRoom.jsx
+2. src/pages/HearingRoom.jsx
+3. src/components/QuickPhrasePanel.jsx
+4. src/quickPhraseStyles.css
+5. src/uiRoomCompact.css
+
+Cara pakai:
+1. Ekstrak ZIP ini.
+2. Copy folder src ke root project UNICALL.
+3. Pilih Replace.
+4. Jalankan ulang:
+   npm run server
+   npm run dev
+
+Hasil:
+- Font room lebih kecil.
+- Panel kanan lebih compact.
+- Kamera/video peserta lebih dominan.
+- Quick phrase tidak kebesaran.
+- Overlay SIBI tetap kecil di pojok kanan bawah video.
