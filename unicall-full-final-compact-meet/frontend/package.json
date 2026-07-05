@@ -1,0 +1,22 @@
+{
+  "name": "unicall-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "node scripts/syncVideos.js && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "sync-videos": "node scripts/syncVideos.js"
+  },
+  "dependencies": {
+    "react": "latest",
+    "react-dom": "latest",
+    "lucide-react": "latest",
+    "socket.io-client": "latest"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "latest",
+    "vite": "latest"
+  }
+}

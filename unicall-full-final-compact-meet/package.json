@@ -1,24 +1,13 @@
 {
-  "name": "unicall-react-vite",
+  "name": "unicall-monorepo",
   "version": "1.0.0",
   "private": true,
-  "type": "module",
+  "workspaces": ["frontend", "backend"],
   "scripts": {
-    "dev": "npm run sync-videos && vite --host 0.0.0.0",
-    "build": "npm run sync-videos && vite build",
-    "preview": "vite preview --host 0.0.0.0",
-    "sync-videos": "node scripts/syncVideos.js",
-    "server": "node server/index.js"
-  },
-  "dependencies": {
-    "@vitejs/plugin-react": "latest",
-    "vite": "latest",
-    "react": "latest",
-    "react-dom": "latest",
-    "lucide-react": "latest",
-    "express": "latest",
-    "socket.io": "latest",
-    "socket.io-client": "latest"
-  },
-  "devDependencies": {}
+    "dev": "npm run dev -w frontend",
+    "build": "npm run build -w frontend",
+    "preview": "npm run preview -w frontend",
+    "sync-videos": "npm run sync-videos -w frontend",
+    "server": "npm run start -w backend"
+  }
 }
