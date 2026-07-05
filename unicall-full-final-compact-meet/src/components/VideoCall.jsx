@@ -1,3 +1,4 @@
+//VideoCall.jsx
 import { useEffect, useRef, useState } from "react";
 import { socket } from "../services/socket";
 import SibiOverlay from "./SibiOverlay";
@@ -40,7 +41,7 @@ function VideoTile({ stream, name, role, mode, isLocal, sibiText }) {
   );
 }
 
-export default function VideoCall({ user, latestHearingMessage = "" }) {
+export default function VideoCall({ user, latestHearingMessage = "", onParticipantCountChange }) {
   const localStreamRef = useRef(null);
   const peersRef = useRef({});
   const remoteInfoRef = useRef({});
@@ -227,6 +228,12 @@ export default function VideoCall({ user, latestHearingMessage = "" }) {
       socket.disconnect();
     };
   }, [user.roomCode, user.name, user.mode]);
+
+  useEffect(() => {
+    if (onParticipantCountChange) {
+      onParticipantCountChange(remoteStreams.length + 1);
+    }
+  }, [remoteStreams.length, onParticipantCountChange]);
 
   function toggleCamera() {
     const next = !cameraOn;

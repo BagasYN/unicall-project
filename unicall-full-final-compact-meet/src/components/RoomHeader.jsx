@@ -1,4 +1,4 @@
-export default function RoomHeader({ mode, roomCode, onExit }) {
+export default function RoomHeader({ mode, roomCode, onExit, participantCount = 1 }) {
   const title = mode === "deaf" ? "Mode Pengguna Tunarungu" : "Mode Pengguna Dengar";
 
   return (
@@ -7,13 +7,15 @@ export default function RoomHeader({ mode, roomCode, onExit }) {
         <div className="logo">UC</div>
         <div>
           <h1>Room UNICALL - {title}</h1>
-          <p>Room: {roomCode} • 4 peserta terhubung</p>
+          {/* Ini yang bikin angka 4-nya hilang dan jadi dinamis */}
+          <p>Room: {roomCode} • {participantCount} peserta terhubung</p>
         </div>
       </div>
 
       <div className="room-actions">
         <span className="badge green">Terhubung</span>
-        <span className="badge">4 Peserta</span>
+        {/* Ini juga kita ubah jadi dinamis */}
+        <span className="badge">{participantCount} Peserta</span>
         <button className="small-btn" onClick={onExit}>
           Keluar
         </button>
